@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: identity-service
+
+server:
+  port: 8083
+
+security:
+  jwt:
+    secret: ${SECURITY_JWT_SECRET:change-me-please-32-bytes-minimum-key}
+    issuer: ${SECURITY_JWT_ISSUER:kleos-identity}
+    ttl-seconds: ${SECURITY_JWT_TTL:3600}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
