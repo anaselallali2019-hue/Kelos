@@ -1,0 +1,17 @@
+target/
+**/target/
+.idea/
+.vscode/
+.DS_Store
+*.log
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.iml
+*.swp
+*.swo
+**/.gradle/
+**/build/
